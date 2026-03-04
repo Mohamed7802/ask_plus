@@ -1,0 +1,33 @@
+# Core
+python-dotenv>=1.0.1
+numpy>=1.26.4
+tenacity>=8.5.0
+
+# OpenAI
+openai>=1.109.0
+tiktoken>=0.6.0
+
+# Pydantic
+pydantic>=2.7.4,<3.0.0
+
+# LangChain
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-openai>=0.1.25
+langchain-text-splitters>=0.2.4
+
+# Vector DB (Pinecone NEW SDK)
+pinecone>=5.0.0
+langchain-pinecone>=0.2.13
+
+# ML utils
+scikit-learn>=1.4.0
+
+# Linting
+ruff>=0.3.0
+
+# Media
+pytube>=15.0.0
+
+# Whisper
+git+https://github.com/openai/whisper.git
